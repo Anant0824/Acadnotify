@@ -2,6 +2,8 @@
 
 AcadNotify is a React and Vite frontend for a department-wise digital notice board for ABES Engineering College.
 
+**Live Demo (Render):** https://acadnotify.onrender.com/
+
 ## Run locally
 
 Requirements: Node.js 18 or newer and npm.
@@ -24,4 +26,8 @@ Add a rewrite rule from `/*` to `/index.html` so React Router URLs work when ope
 
 ## Current data and access model
 
-The included notice, event, and notification records are sample content. User-created records and preferences are saved in the current browser's `localStorage`; they do not sync to other users or devices. The Student, Faculty, and Admin selector is a UI preview switch, not authentication or authorization. This frontend has no API, database, identity provider, or server-side access controls. Connect those services and enforce roles on the server before using it with real campus information or publishing it as an operational notice system.
+- There is no real authentication, authorization, or server-side role enforcement.
+- Sign-in requires no credentials — click sign in directly to enter the workspace.
+- Accounts created in **User management** (`acadnotify-users` in `localStorage`) are only a local directory list and are not checked during sign-in.
+- The included notice, event, and notification records are sample content. User-created records and preferences are saved in the current browser's `localStorage`; they do not sync to other users or devices.
+- The Student, Faculty, and Admin selector is a UI preview switch. Connect an API, database, and identity provider with server-side role enforcement before using this with real campus information.
