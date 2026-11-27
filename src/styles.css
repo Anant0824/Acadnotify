@@ -67,3 +67,11 @@ body{background:#faf8f5;color:#343238}
 .board-empty .empty-icon{background:#ffffff1c;color:#f0cb6c}
 .board-empty b{font-size:12px}.board-empty p{font-size:9px;line-height:1.6;color:#eadde0;margin:0}
 .stats-grid:empty{display:none}
+.header-campus{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:#f7e9e9;color:#842333;font-size:10px;font-weight:700;letter-spacing:.2px;white-space:nowrap}
+.app-footer{align-items:center;gap:12px}
+.footer-credits,.footer-meta{display:flex;flex-direction:column;gap:3px}
+.footer-credits strong{color:#47546a;font-weight:700}
+.footer-team{color:#842333;font-weight:600}
+.footer-meta{align-items:flex-end;text-align:right}
+.footer-storage{display:inline-flex;align-items:center;gap:5px}
+@media(max-width:620px){.header-campus{display:none}.app-footer{align-items:flex-start}.footer-meta{align-items:flex-start;text-align:left}}
